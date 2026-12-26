@@ -1,3 +1,15 @@
+Yusef Garden 2.7.1 — 2026-12-26
+
+VOICE CORRECTION:
+- Restores the exact original ElevenLabs Mohsen praise from audio/extra.mp3, slice [0,1.67]. No regeneration, resampling, speed, pitch or gain changes.
+- Original file: ElevenLabs_2026-12-20T12_12_25_Mohsen - Egyptian Arabic Narrator_pvc_s50_sim75_v4.mp3.
+- System-generated greeting/praise entries are removed from the embedded bank and source archive. No system speech generation is permitted for this game.
+- Only Yusef-Garden 2.7.1 is emitted. The generic edition is pending new ElevenLabs Mohsen recordings; the approved generic recordings are not available yet. Do not use 2.7.0 as the corrected generic audio release.
+- Build: python build.py; powershell -File android.ps1 -Variant Yusef.
+- Tests now target the corrected Yusef release. variants-test.cjs verifies original audio SHA256, slice timing, actual playback routing, and writing feedback.
+
+The prior feature history and validation limits follow:
+
 Kids / Yusef Garden 2.7.0 — 2026-12-26
 
 Source: garden-rs/game.rs (Rust game rules), template.html (existing UI/audio), writing.js (new drawing UI).
@@ -7,12 +19,12 @@ Layout retained from 2.3.1: the four main sections appear in a compact 2-by-2 gr
 New in 2.7.0:
 - Both Kids-Garden and Yusef-Garden HTML/APK variants are built from the same source. Yusef variant keeps the personalized label and says برافو عليك يا يوسف; generic variant says برافو عليك، شاطر. Both contain every fix and new coloring page.
 - build.py emits both HTML files. Android builds use isolated variant directories. The Yusef APK retains the previous package ID and signing key for updates.
-- Generic UI and app label: بستان الأطفال. New local Microsoft Hoda speech says برافو عليك، شاطر and a name-free welcome. No child name is used by greeting/praise playback or displayed in the UI.
+- Generic UI and app label: بستان الأطفال. In 2.7.0, system speech was mistakenly introduced; this is superseded by the correction above. No child name is used by greeting/praise playback or displayed in the UI.
 - Separate Android package eg.garden.kids can coexist with the earlier personalized app; existing app settings stay in that app. Previous release folders are unchanged.
 - Fixed all shape thumbnails on older browsers: replaced unsupported Path2D.roundRect with quadratic curves and resetTransform with setTransform.
 - New لوّن الصورة button in all 28 Arabic and 26 English letter lessons. 46 original vector pages cover the lesson vocabulary (some objects are shared by both languages). letter-art.js holds editable canvas paths.
 - Nine paint colors, recoloring, reset, manual next/wrap and return to lesson. Internal details are protected from painting. Coloring stays open after praise; writing thresholds still apply to writing exercises.
-- generic-voices.ps1 reproduces the two generic speech clips with the existing Windows speech workflow; generated WAVs are bundled, so this is not needed for normal builds.
+- System speech generation is now disabled.
 - node letter-coloring-test.cjs tests all 54 lesson pictures, real shape thumbnail clicks, protected lines/background, recoloring and navigation; repeated with roundRect/resetTransform/WASM/PointerEvent disabled. All 46 vector pictures reviewed in a contact sheet.
 
 Retained from 2.6.0:

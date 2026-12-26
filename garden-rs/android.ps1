@@ -1,13 +1,13 @@
-﻿param([ValidateSet('Kids','Yusef')][string]$Variant='Kids')
+﻿param([ValidateSet('Kids','Yusef')][string]$Variant='Yusef')
 $ErrorActionPreference='Stop'
 $PSNativeCommandUseErrorActionPreference=$true
 Set-Location $PSScriptRoot
 $bt='C:\Android\Sdk\build-tools\34.0.0'
 $jar='C:\Android\Sdk\platforms\android-34\android.jar'
-$dest="..\distribution\v2.7.0\$Variant-Garden-2.7.0.apk"
+$dest="..\distribution\v2.7.1\$Variant-Garden-2.7.1.apk"
 $build="work/build-$Variant"
 New-Item -ItemType Directory -Force "$build/assets","$build/classes","$build/dex","$build/src" | Out-Null
-Copy-Item "..\distribution\v2.7.0\$Variant-Garden-2.7.0.html" "$build/assets/index.html"
+Copy-Item "..\distribution\v2.7.1\$Variant-Garden-2.7.1.html" "$build/assets/index.html"
 $manifest=Get-Content AndroidManifest.xml -Raw -Encoding UTF8
 $javaSource=Get-Content Garden.java -Raw -Encoding UTF8
 if($Variant -eq 'Yusef'){
