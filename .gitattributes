@@ -1,0 +1,7 @@
+# Preserve downloadable release bytes and avoid huge embedded-media diffs.
+distribution/** -text -diff
+*.mp3 binary
+*.wav binary
+*.webp binary
+*.ttf binary
+*.apk binary

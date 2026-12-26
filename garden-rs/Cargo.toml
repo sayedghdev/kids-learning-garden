@@ -1,0 +1,12 @@
+[package]
+name = "yusef_garden"
+version = "2.7.0"
+edition = "2021"
+
+[lib]
+path = "game.rs"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "s"
+panic = "abort"

@@ -1,0 +1,17 @@
+# Local build files and private signing material
+**/work/
+**/target/
+**/__pycache__/
+*.pyc
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.idsig
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db

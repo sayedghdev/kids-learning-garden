@@ -1,0 +1,246 @@
+[
+  {
+    "number": 1,
+    "name": "الفاتحة",
+    "textSource": "https://api.alquran.cloud/v1/surah/1/quran-uthmani",
+    "audioSource": "https://api.alquran.cloud/v1/surah/1/ar.husary",
+    "ayahs": [
+      {
+        "number": 1,
+        "globalNumber": 1,
+        "text": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "file": "1-1.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/1.mp3"
+      },
+      {
+        "number": 2,
+        "globalNumber": 2,
+        "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "file": "1-2.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/2.mp3"
+      },
+      {
+        "number": 3,
+        "globalNumber": 3,
+        "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+        "file": "1-3.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/3.mp3"
+      },
+      {
+        "number": 4,
+        "globalNumber": 4,
+        "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+        "file": "1-4.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/4.mp3"
+      },
+      {
+        "number": 5,
+        "globalNumber": 5,
+        "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "file": "1-5.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/5.mp3"
+      },
+      {
+        "number": 6,
+        "globalNumber": 6,
+        "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+        "file": "1-6.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6.mp3"
+      },
+      {
+        "number": 7,
+        "globalNumber": 7,
+        "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+        "file": "1-7.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/7.mp3"
+      }
+    ]
+  },
+  {
+    "number": 112,
+    "name": "الإخلاص",
+    "textSource": "https://api.alquran.cloud/v1/surah/112/quran-uthmani",
+    "audioSource": "https://api.alquran.cloud/v1/surah/112/ar.husary",
+    "ayahs": [
+      {
+        "number": 1,
+        "globalNumber": 6222,
+        "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+        "file": "112-1.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6222.mp3"
+      },
+      {
+        "number": 2,
+        "globalNumber": 6223,
+        "text": "ٱللَّهُ ٱلصَّمَدُ",
+        "file": "112-2.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6223.mp3"
+      },
+      {
+        "number": 3,
+        "globalNumber": 6224,
+        "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+        "file": "112-3.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6224.mp3"
+      },
+      {
+        "number": 4,
+        "globalNumber": 6225,
+        "text": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+        "file": "112-4.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6225.mp3"
+      }
+    ]
+  },
+  {
+    "number": 113,
+    "name": "الفلق",
+    "textSource": "https://api.alquran.cloud/v1/surah/113/quran-uthmani",
+    "audioSource": "https://api.alquran.cloud/v1/surah/113/ar.husary",
+    "ayahs": [
+      {
+        "number": 1,
+        "globalNumber": 6226,
+        "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+        "file": "113-1.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6226.mp3"
+      },
+      {
+        "number": 2,
+        "globalNumber": 6227,
+        "text": "مِن شَرِّ مَا خَلَقَ",
+        "file": "113-2.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6227.mp3"
+      },
+      {
+        "number": 3,
+        "globalNumber": 6228,
+        "text": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+        "file": "113-3.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6228.mp3"
+      },
+      {
+        "number": 4,
+        "globalNumber": 6229,
+        "text": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+        "file": "113-4.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6229.mp3"
+      },
+      {
+        "number": 5,
+        "globalNumber": 6230,
+        "text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+        "file": "113-5.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6230.mp3"
+      }
+    ]
+  },
+  {
+    "number": 114,
+    "name": "الناس",
+    "textSource": "https://api.alquran.cloud/v1/surah/114/quran-uthmani",
+    "audioSource": "https://api.alquran.cloud/v1/surah/114/ar.husary",
+    "ayahs": [
+      {
+        "number": 1,
+        "globalNumber": 6231,
+        "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+        "file": "114-1.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6231.mp3"
+      },
+      {
+        "number": 2,
+        "globalNumber": 6232,
+        "text": "مَلِكِ ٱلنَّاسِ",
+        "file": "114-2.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6232.mp3"
+      },
+      {
+        "number": 3,
+        "globalNumber": 6233,
+        "text": "إِلَٰهِ ٱلنَّاسِ",
+        "file": "114-3.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6233.mp3"
+      },
+      {
+        "number": 4,
+        "globalNumber": 6234,
+        "text": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+        "file": "114-4.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6234.mp3"
+      },
+      {
+        "number": 5,
+        "globalNumber": 6235,
+        "text": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+        "file": "114-5.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6235.mp3"
+      },
+      {
+        "number": 6,
+        "globalNumber": 6236,
+        "text": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+        "file": "114-6.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6236.mp3"
+      }
+    ]
+  },
+  {
+    "number": 108,
+    "name": "الكوثر",
+    "textSource": "https://api.alquran.cloud/v1/surah/108/quran-uthmani",
+    "audioSource": "https://api.alquran.cloud/v1/surah/108/ar.husary",
+    "ayahs": [
+      {
+        "number": 1,
+        "globalNumber": 6205,
+        "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+        "file": "108-1.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6205.mp3"
+      },
+      {
+        "number": 2,
+        "globalNumber": 6206,
+        "text": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+        "file": "108-2.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6206.mp3"
+      },
+      {
+        "number": 3,
+        "globalNumber": 6207,
+        "text": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+        "file": "108-3.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6207.mp3"
+      }
+    ]
+  },
+  {
+    "number": 103,
+    "name": "العصر",
+    "textSource": "https://api.alquran.cloud/v1/surah/103/quran-uthmani",
+    "audioSource": "https://api.alquran.cloud/v1/surah/103/ar.husary",
+    "ayahs": [
+      {
+        "number": 1,
+        "globalNumber": 6177,
+        "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْعَصْرِ",
+        "file": "103-1.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6177.mp3"
+      },
+      {
+        "number": 2,
+        "globalNumber": 6178,
+        "text": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
+        "file": "103-2.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6178.mp3"
+      },
+      {
+        "number": 3,
+        "globalNumber": 6179,
+        "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+        "file": "103-3.mp3",
+        "source": "https://cdn.islamic.network/quran/audio/128/ar.husary/6179.mp3"
+      }
+    ]
+  }
+]
