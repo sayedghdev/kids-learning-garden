@@ -1,5 +1,5 @@
 const {chromium}=require('playwright');
-(async()=>{let b=await chromium.launch({channel:'chrome',args:['--allow-file-access-from-files']});try{let p=await b.newPage({viewport:{width:375,height:800}});p.on('pageerror',e=>console.log(e.message));p.setDefaultTimeout(3500);await p.goto(require('url').pathToFileURL(process.cwd()+'/../distribution/v2.7.1/Yusef-Garden-2.7.1.html').href);await p.context().setOffline(true);await p.click('.tile');
+(async()=>{let b=await chromium.launch({channel:'chrome',args:['--allow-file-access-from-files']});try{let p=await b.newPage({viewport:{width:375,height:800}});p.on('pageerror',e=>console.log(e.message));p.setDefaultTimeout(3500);await p.goto(require('url').pathToFileURL(process.cwd()+'/../distribution/v2.7.2/Yusef-Garden-2.7.2.html').href);await p.context().setOffline(true);await p.click('.tile');
 await p.waitForFunction(()=>current==='alif3:3'&&source);
 console.log(await p.evaluate(async()=>{
  const lessonSource=source;

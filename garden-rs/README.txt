@@ -1,3 +1,12 @@
+Kids / Yusef Garden 2.7.2 — 2026-12-26
+
+CURRENT RELEASE:
+- Both editions are available. Generic temporary praise is برافو عليك, cropped at 0.86s from the original ElevenLabs Mohsen recording. The original MP3 bytes are unchanged.
+- Yusef keeps the complete original 1.67s phrase. Generic home does not play the personalized welcome.
+- No new speech was generated. See VOICE-SOURCES.txt for provenance, hash and crop timings.
+- Build both HTML files with python build.py; build each APK with android.ps1 -Variant Kids or -Variant Yusef.
+- Earlier entries below are historical, including the now-resolved generic audio blocker.
+
 Yusef Garden 2.7.1 — 2026-12-26
 
 VOICE CORRECTION:

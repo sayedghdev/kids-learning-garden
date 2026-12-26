@@ -95,7 +95,7 @@ function updateWritingProgress(){
  $('writing-status').textContent='لوّنت '+num(pct)+'٪'+(w.kind>=4?'':' — المطلوب '+num(w.threshold)+'٪');
  if(w.kind>=4){if(!w.celebrated&&rules.writing_complete(w.colored,w.target)){w.celebrated=true;speak(praise())}return}
  if(rules.writing_complete_at(w.colored,w.target,w.threshold)){
- w.done=true;w.down=false;$('completion-input').disabled=true;$('completion-save').disabled=true;$('writing-status').textContent='🌟 برافو عليك، شاطر!';speak(praise());
+ w.done=true;w.down=false;$('completion-input').disabled=true;$('completion-save').disabled=true;$('writing-status').textContent='🌟 برافو عليك!';speak(praise());
  writingTimer=setTimeout(function(){if(writing!==w)return;if(w.kind===2||w.kind===3){const lessonMode=w.kind===2?1:2;closeWriting();i=i+1<rules.size(lessonMode,+en)?i+1:0;turn=0;play();openWriting(w.kind)}else if(w.kind===1){if(w.exercise===penPaths.length-1){closeWriting();$('feedback').textContent='🌟 خلّصت التدريب، برافو!'}else openWriting(1,w.exercise+1)}else if(w.stage===0){openWriting(0,0,1)}else{closeWriting();i=rules.advance(0,i,+en);turn=0;play();openWriting(0)}},2400);
  }
 }
