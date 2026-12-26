@@ -1,4 +1,4 @@
-Game praise audio — 2.7.2
+Game praise audio — 2.7.3
 
 Provider: ElevenLabs
 Voice: Mohsen - Egyptian Arabic Narrator
@@ -7,8 +7,8 @@ Bundled unchanged as audio/extra.mp3.
 SHA256: 7ebc3580937e53d736357c9829c5190f56c7fdcc55e5a99a76b5aa42b53b5dbe
 
 Yusef praise: extra:0, offset 0, duration 1.67 seconds (original full phrase).
-Generic temporary praise: extra:16, offset 0, duration 0.86 seconds (برافو عليك only).
+Generic temporary praise: extra:16, offset 0, duration 0.82 seconds (برافو عليك only).
 The player crops playback directly from the original MP3. No new voice, resampling, pitch/speed adjustment, voice cloning or speech synthesis is used.
-The crop boundary was checked using local Arabic speech word timing and recognition of the isolated crop. Generic home greeting is silent to avoid the personalized greeting.
+The crop was shortened to 0.82s after user feedback that 0.86s retained the start of the next word. Generic home greeting is silent to avoid the personalized greeting.
 
 Do not replace approved ElevenLabs voice material with system TTS or another provider.

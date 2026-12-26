@@ -1,6 +1,6 @@
 const assert=require('assert');
 const {chromium}=require('playwright');
-const url=require('url').pathToFileURL(require('path').resolve('../distribution/v2.7.2/Yusef-Garden-2.7.2.html')).href;
+const url=require('url').pathToFileURL(require('path').resolve('../distribution/v2.7.3/Yusef-Garden-2.7.3.html')).href;
 (async()=>{
  const b=await chromium.launch({channel:'chrome'});
  try{

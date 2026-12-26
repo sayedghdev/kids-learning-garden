@@ -2,7 +2,7 @@ from pathlib import Path as P
 import re,json,base64,wave,subprocess,shutil
 from offline import compile_rules, javascript_rules
 enc=lambda data:base64.b64encode(data).decode()
-out=P("../distribution/v2.7.2")
+out=P("../distribution/v2.7.3")
 out.mkdir(exist_ok=True,parents=True)
 if shutil.which("cargo") and shutil.which("rustup") and b"wasm32-unknown-unknown" in subprocess.check_output(["rustup","target","list","--installed"]):
     subprocess.run(["cargo","build","--release","--offline","--target","wasm32-unknown-unknown"],check=True)
@@ -21,8 +21,8 @@ s=P("template.html").read_text("utf8").replace("__QURAN_JS__",P("quran.js").read
 # Both variants use the original ElevenLabs MP3. Generic praise is a timed crop.
 assert len(parts['extra'])==17, 'Approved original-voice crop is required'
 generic=s.replace("return ['genericPraise:0']","return ['extra:16']").replace("return 'genericWelcome:0'","return []")
-(out/"Kids-Garden-2.7.2.html").write_text(generic,"utf8")
+(out/"Kids-Garden-2.7.3.html").write_text(generic,"utf8")
 
 
-personal=s.replace("بستان الأطفال","بستان يوسف").replace("KIDS GARDEN · 2.7.2","YUSEF · 2.7.2").replace("برافو عليك!","برافو عليك يا يوسف!").replace("return ['genericPraise:0']","return ['extra:0']").replace("return 'genericWelcome:0'","return 'act:0'")
-(out/"Yusef-Garden-2.7.2.html").write_text(personal,"utf8")
+personal=s.replace("بستان الأطفال","بستان يوسف").replace("KIDS GARDEN · 2.7.3","YUSEF · 2.7.3").replace("برافو عليك!","برافو عليك يا يوسف!").replace("return ['genericPraise:0']","return ['extra:0']").replace("return 'genericWelcome:0'","return 'act:0'")
+(out/"Yusef-Garden-2.7.3.html").write_text(personal,"utf8")

@@ -5,7 +5,7 @@ const {chromium}=require('playwright');
  const p=await browser.newPage({viewport:{width:360,height:800},isMobile:true,hasTouch:true});
  p.on('pageerror',console.error);
  await p.context().setOffline(true);
- await p.goto(require('url').pathToFileURL(process.cwd()+'/../distribution/v2.7.2/Yusef-Garden-2.7.2.html').href);
+ await p.goto(require('url').pathToFileURL(process.cwd()+'/../distribution/v2.7.3/Yusef-Garden-2.7.3.html').href);
  p.setDefaultTimeout(4000);
  await p.click('#realMode');
  await p.reload();
