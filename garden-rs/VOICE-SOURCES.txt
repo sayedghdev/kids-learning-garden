@@ -1,14 +1,28 @@
-Game praise audio — 2.7.3
+Game praise audio — 2.8.0
 
 Provider: ElevenLabs
 Voice: Mohsen - Egyptian Arabic Narrator
+Kids praise: «برافو عليك شاطر» generated 2026-12-26 with Eleven v4, voice ID OviI1qA8L4yZFsgWYXfC, one short take. Bundled unchanged as audio/kidsPraise.mp3.
+Kids praise SHA256: eca825640731d71ba2063bad196a8b90f5ddba7ae4fb0a5df3d5c3159d6d2fbf
+Yusef praise: extra:0, offset 0, duration 1.67 seconds (original full phrase).
+The Kids clip is a new ElevenLabs recording; it does not alter the original user-provided Yusef MP3.
 Original user-provided file: ElevenLabs_2026-12-20T12_12_25_Mohsen - Egyptian Arabic Narrator_pvc_s50_sim75_v4.mp3
 Bundled unchanged as audio/extra.mp3.
 SHA256: 7ebc3580937e53d736357c9829c5190f56c7fdcc55e5a99a76b5aa42b53b5dbe
 
-Yusef praise: extra:0, offset 0, duration 1.67 seconds (original full phrase).
-Generic temporary praise: extra:16, offset 0, duration 0.82 seconds (برافو عليك only).
-The player crops playback directly from the original MP3. No new voice, resampling, pitch/speed adjustment, voice cloning or speech synthesis is used.
-The crop was shortened to 0.82s after user feedback that 0.86s retained the start of the next word. Generic home greeting is silent to avoid the personalized greeting.
+Generic home greeting is silent to avoid the personalized greeting.
 
 Do not replace approved ElevenLabs voice material with system TTS or another provider.
+
+Movement instructions — 2.8.1
+Provider: ElevenLabs
+Voice: Mohsen - Egyptian Arabic Narrator (OviI1qA8L4yZFsgWYXfC)
+Model: Eleven v4; one 11-instruction Arabic take, generated 2026-12-28 at an actual cost of 337 credits.
+Original recording: audio/moveNew.mp3 (35.68 seconds), bundled unchanged. The 11 in-app prompts use word-aligned offsets in parts.json to play only their matching instruction.
+SHA256: E84C013AA8619D974C2D97AADE8B0435C3B6AC33E272674EAB789136BF157924
+
+Alphabet instrumental cues — 2.8.1
+Provider: OpenAI Sound
+Two original instrumentals generated for this game on 2026-12-28: Arabic (18 seconds, oud, glockenspiel and soft hand percussion) and English (17 seconds, xylophone, music box and soft claps). Neither contains vocals or spoken words. Both are bundled as WAV and their original musical compositions are synchronized with an on-screen letter highlight sequence.
+SHA256 (Arabic): A0DA55E38C083DAB8FBC23A22E5BA28FC8A3B9D0CCA232E28D7E4C84E87C874D
+SHA256 (English): 30C3946EB30E00F2E64F4843BEC8ADB6DEF3DD0633A0C16D94F5CA7C7DABB0E7

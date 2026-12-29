@@ -2,7 +2,9 @@
 #[no_mangle]
 pub extern "C" fn size(mode: i32, english: i32) -> i32 {
     if mode == 0 { 28 - english * 2 } else {
-        if mode == 2 { 15 } else { 11 }
+        if mode == 2 { 15 } else {
+            if mode == 3 { 22 } else { 11 }
+        }
     }
 }
 

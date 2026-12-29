@@ -1,11 +1,18 @@
-Kids / Yusef Garden 2.7.3 — 2026-12-26
+Dr Kids / Dr Kids Yussif 2.9.0 — 2026-12-29
 
 CURRENT RELEASE:
-- Both editions are available. Generic temporary praise is برافو عليك, cropped at 0.82s from the original ElevenLabs Mohsen recording. The original MP3 bytes are unchanged.
-- Yusef keeps the complete original 1.67s phrase. Generic home does not play the personalized welcome.
-- No new speech was generated. See VOICE-SOURCES.txt for provenance, hash and crop timings.
+- The Quran screen has compact side-by-side playback, navigation and repeat controls. Pause/resume preserves the repeat count, whole-surah learning restarts from the first verse and advances immediately after each verse repetition set. Basmala is shown separately and played before the first verse of every requested surah except Al-Fatiha, where it is already the first verse.
+- All 15 shape activities and their coloring choices now switch between the existing extruded 3D drawings and a separate realistic painted-block image for each shape.\n- In «يلا نتحرّك», all 22 movement prompts have paired 3D and realistic illustrations. A ولد/بنت selector switches the character and remembers the choice. The movement screen no longer pulses/zooms, and the character selector stays within narrow phone screens.
+- Quran word selection (3/4/5) currently highlights the chosen words, but playback still uses the complete verse. Word-level timing is not available in the bundled recordings, so the player does not guess cut points; exact selected-word playback remains unfinished.
+- App names: Dr Kids and Dr Kids Yussif. Kids praise says برافو عليك شاطر using a short ElevenLabs Mohsen recording. Yussif keeps the complete original 1.67s phrase and recording.
+- Generic home does not play the personalized welcome.
+- See VOICE-SOURCES.txt for ElevenLabs voice provenance and audio hashes.
+- Each Arabic and English letter lesson has an original instrumental alphabet tune button; letters highlight in sequence with the music. The Arabic 18-second tune uses oud and glockenspiel; the English 17-second tune uses xylophone/music-box sounds. Both are original, with no sung or spoken words.
+- Movement section has 22 activities. The 11 new Arabic prompts each play a matching clip from one approved ElevenLabs recording in Mohsen Egyptian Arabic (337 credits, 2026-12-28); the English prompts remain silent instead of playing mismatched Arabic audio. The recording is embedded offline and split by word-alignment timestamps.
+- In Quran, the next-verse button starts playback immediately. “Learn the surah” continues verse-by-verse with configured repeat and pause values; repeat/pause settings are under previous/next.
+- The Quran room lets the child choose 3, 4 or 5 words per highlighted chunk and manually move back/forward after learning a chunk. Original verse recordings remain whole and unedited; the highlighted text tells the child what to repeat.
 - Build both HTML files with python build.py; build each APK with android.ps1 -Variant Kids or -Variant Yusef.
-- Earlier entries below are historical, including the now-resolved generic audio blocker.
+- Verified: Quran playback, movement visuals and selection, 3D/realistic switching, all 15 shape activities, Kids/Yusef audio routing, and Quran chunk tests passed. Both APKs built and signature-verified (minSdk 24); Android 7 startup syntax was audited. No Android 7 physical device/emulator was available for an install-and-launch smoke test.\n- The local signing key is a test/release key retained from 2026-12-20; APK signatures verify. Do not treat this as Play Store publishing or upload until key ownership is confirmed.\n- Earlier entries below are historical, including the now-resolved generic audio blocker.
 
 Yusef Garden 2.7.1 — 2026-12-26
 
@@ -26,7 +33,7 @@ Source: garden-rs/game.rs (Rust game rules), template.html (existing UI/audio), 
 Layout retained from 2.3.1: the four main sections appear in a compact 2-by-2 grid. Pen training is a fifth, equally sized square centered below. Removed inherited flex gap that forced wrapping into one column.
 
 New in 2.7.0:
-- Both Kids-Garden and Yusef-Garden HTML/APK variants are built from the same source. Yusef variant keeps the personalized label and says برافو عليك يا يوسف; generic variant says برافو عليك، شاطر. Both contain every fix and new coloring page.
+- Both Kids-Garden and Yusef-Garden HTML/APK variants are built from the same source. Yusef variant keeps the personalized label and says برافو عليك يا يوسف; Kids says برافو عليك شاطر. Both contain every fix and new coloring page.
 - build.py emits both HTML files. Android builds use isolated variant directories. The Yusef APK retains the previous package ID and signing key for updates.
 - Generic UI and app label: بستان الأطفال. In 2.7.0, system speech was mistakenly introduced; this is superseded by the correction above. No child name is used by greeting/praise playback or displayed in the UI.
 - Separate Android package eg.garden.kids can coexist with the earlier personalized app; existing app settings stay in that app. Previous release folders are unchanged.

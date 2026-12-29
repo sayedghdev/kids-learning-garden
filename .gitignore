@@ -10,6 +10,17 @@
 *.key
 *.pem
 *.idsig
+garden-rs/adbkey
+garden-rs/adbkey.pub
+garden-rs/Alif-*.wav
+garden-rs/Alif.wav
+garden-rs/Fatha.wav
+garden-rs/ba.png
+garden-rs/star.png
+garden-rs/audio/genericWelcome.wav
+garden-rs/audio/genericPraise.wav
+garden-rs/audio/personalizedPraise.wav
+garden-rs/audio/genericPraise-generated-full.mp3
 .env
 .env.*
 node_modules/

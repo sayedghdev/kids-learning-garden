@@ -3,8 +3,8 @@ const {chromium}=require('playwright');
 (async()=>{const b=await chromium.launch({channel:'chrome'});try{for(const legacy of [false,true]){
  const p=await b.newPage({viewport:{width:360,height:800},hasTouch:true});const errors=[];p.on('pageerror',e=>errors.push(e.message));
  if(legacy)await p.addInitScript(()=>{Path2D.prototype.roundRect=undefined;CanvasRenderingContext2D.prototype.resetTransform=undefined;window.WebAssembly=undefined;window.PointerEvent=undefined;NodeList.prototype.forEach=undefined;Array.prototype.includes=undefined});
- await p.context().setOffline(true);await p.goto(require('url').pathToFileURL(require('path').resolve('../distribution/v2.7.3/Yusef-Garden-2.7.3.html')).href);
- assert.equal(await p.title(),'بستان يوسف');assert(await p.locator('body').innerText().then(s=>s.includes('يوسف')));
+ await p.context().setOffline(true);await p.goto(require('url').pathToFileURL(require('path').resolve('../distribution/v2.9.0/Yusef-Garden-2.9.0.html')).href);
+ assert.equal(await p.title(),'Dr Kids Yussif');assert(await p.locator('body').innerText().then(s=>s.includes('Dr Kids Yussif')));
  await p.evaluate(()=>{sound=false});await p.click('button[onclick="openColoring()"]');
  assert.equal(await p.locator('canvas[data-toy]').count(),12);
  assert(await p.locator('canvas[data-toy]').evaluateAll(cs=>cs.every(c=>c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(v=>v>0))));

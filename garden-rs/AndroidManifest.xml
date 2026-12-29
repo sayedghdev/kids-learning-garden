@@ -1,6 +1,6 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="eg.garden.kids" android:versionCode="273" android:versionName="2.7.3">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="eg.garden.kids" android:versionCode="290" android:versionName="2.9.0">
  <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34"/>
- <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="بستان الأطفال" android:allowBackup="false" android:usesCleartextTraffic="false" android:icon="@drawable/garden">
+ <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="Dr Kids" android:allowBackup="false" android:usesCleartextTraffic="false" android:icon="@drawable/garden">
  <activity android:name=".Garden" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
  <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
  </activity></application>
